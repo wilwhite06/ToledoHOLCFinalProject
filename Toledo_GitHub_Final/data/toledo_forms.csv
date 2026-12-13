@@ -1,0 +1,79 @@
+Form,Grade,Area_ID,PDF_page,Black_1c,Foreign_1c,Industry_1c,Housing_1c,General_1c,Black_5,Note_1c,Selected_note_5
+A1,A,1,16,0,0,0,0,0,0,No adverse feature listed.,The appraiser placed this section of Ottawa Hills outside the city.
+A2,A,2,17,0,0,0,0,0,0,No adverse feature listed.,
+A3,A,3,18,0,0,0,0,0,0,No adverse feature listed.,
+A4,A,4,19,0,0,0,0,0,0,No adverse feature listed.,
+A5,A,5,20,0,0,0,0,0,0,No adverse feature listed.,
+A6,A,6,21,0,0,0,0,0,0,No adverse feature listed.,
+A7,A,7,22,0,0,0,0,0,0,No adverse feature listed.,
+A8,A,8,23,0,0,1,0,0,0,Cemetery and a rail line at the edge.,The appraiser expected improvement despite the adjacent rail line.
+A9,A,9,24,0,0,0,0,0,0,"Minimal concerns, unspecified.",
+A10,A,10,25,0,0,0,0,0,0,Cemetery and neighboring C18.,
+A11,A,11,26,0,0,0,0,0,0,"Minimal concerns, unspecified.",
+A12,A,12,27,0,0,0,0,0,0,Approach through a lower-priced district.,
+B1,B,1,28,0,0,0,0,0,0,"Minimal concerns, unspecified.",
+B2,B,2,29,0,0,1,0,0,0,One rail line runs through the area.,Cheaper housing along the tracks and possible recovery with employment.
+B3,B,3,30,0,0,0,0,0,0,Cemetery and commercial zoning.,
+B4,B,4,31,0,0,0,0,0,0,"Minimal concerns, unspecified.",
+B5,B,5,32,0,0,0,1,0,0,Cinder surfacing and limited utility service.,
+B6,B,6,33,0,0,0,1,0,0,Few utilities in an isolated development.,
+B7,B,7,34,0,0,1,0,0,0,"Industry on one side, cemetery and cheaper area nearby.",
+B8,B,8,35,0,0,1,0,0,0,Industrial expansion and proximity to C18.,The appraiser associated nearby industry with difficulties on the eastern edge.
+B9,B,9,36,0,0,1,0,0,0,"Industrial center in view, adjoining C territory.",
+B10,B,10,37,0,0,0,0,0,0,"Income and changes in occupancy, including boarding houses.",
+B11,B,11,38,,,,,,0,No entry visible in this field.,Describes changes in a formerly prestigious residential section.
+B12,B,12,39,0,0,0,0,0,0,Adjoining C territory.,
+B13,B,13,40,0,0,0,0,0,0,C territory on several sides.,
+B14,B,14,41,0,0,0,0,0,0,Surrounding area graded C.,
+B15,B,15,42,0,0,0,0,0,0,Peripheral location only.,
+B16,B,16,43,0,0,0,1,0,0,Cinder surfacing and peripheral location.,
+B17,B,17,44,0,0,0,1,0,0,Insufficient utilities and peripheral location.,
+B18,B,18,45,0,0,0,0,0,0,"Minimal concerns, unspecified.",
+B19,B,19,46,0,0,0,1,0,0,Street surfaces made of cinders.,Proximity to rail employment presented as an advantage.
+B20,B,20,47,0,0,0,1,0,0,Street surfaces and lack of services other than electricity.,
+B21,B,21,48,0,0,0,0,0,0,Peripheral location only.,
+B22,B,22,49,0,0,0,0,0,0,"Minimal concerns, unspecified.",
+C1,C,1,50,0,0,0,1,0,0,"Cinder surfacing and little utility service, among other concerns.",
+C2,C,2,51,0,0,0,0,0,0,Absence of restrictions.,
+C3,C,3,52,0,0,0,0,0,0,Surrounded by land without subdivision plans.,
+C4,C,4,53,0,0,0,1,0,0,"Utility limitations, distance and restrictions.",
+C5,C,5,54,0,0,0,1,0,0,"Only electricity available, remote from services.",Projects that households with lower incomes will move in.
+C6,C,6,55,0,0,0,0,0,0,Cemetery nearby.,
+C7,C,7,56,0,0,0,0,0,0,Slow development near unsubdivided land.,Industry is nearby. This is outside the field used to count industrial drawbacks.
+C8,C,8,57,0,0,1,0,0,0,Industry expanding from the south.,
+C9,C,9,58,0,0,0,1,0,0,"Streets in poor shape, few utilities and poor transit.",
+C10,C,10,59,0,0,0,1,0,0,"Dead ends, poor transit and little utility service.",
+C11,C,11,60,0,0,0,0,0,0,Isolation and restrictions.,
+C12,C,12,61,0,0,0,1,0,0,"Converted cottages, crowded homes and narrow streets.",
+C13,C,13,62,0,0,0,0,0,0,Amusement park next door.,
+C14,C,14,63,0,0,0,1,0,0,"Missing gas, sewer and water service.",
+C15,C,15,64,0,0,1,0,0,0,Industrial exposure with smoke and grime.,
+C16,C,16,65,0,1,1,0,1,0,"People described as foreign, industrial zoning and unspecified age.",
+C17,C,17,66,0,0,0,0,1,0,"Congestion and age, bordering a red area.",
+C18,C,18,67,0,0,1,0,0,1,"Commercial and industrial expansion, traffic noise.",The appraiser describes Black newcomers as a threat on the eastern edge and discusses commerce on Dorr Street.
+C19,C,19,68,0,0,1,1,0,0,Industrial proximity and limited utility service.,The same nearby industry could improve job prospects.
+C20,C,20,69,0,0,0,1,0,0,"Condition of homes, utilities and dead ends.",
+C21,C,21,70,0,0,0,1,0,0,"Inadequate transport and services, dead ends.",
+C22,C,22,71,0,0,1,1,0,0,"Rail-yard pollution and noise, dead ends and traffic.",Access to rail jobs presented as an advantage for railroad workers.
+C23,C,23,72,0,0,1,0,1,0,Rail exposure and a reference to age.,
+C24,C,24,73,0,1,1,0,0,0,"People described as foreign, neighboring D area and railway nuisance.",
+C25,C,25,74,0,0,1,0,0,0,"Railway nuisance, hospital and traffic.",
+C26,C,26,75,0,0,0,0,0,0,Traffic volume alone.,
+C27,C,27,76,1,0,1,1,0,0,"Black residents framed as intruders, narrow streets, rail exposure and limited improvements.",Places this district in Wood County and links it to glass production.
+C28,C,28,77,0,0,1,0,0,0,"Railway nuisance, isolation and neighboring D area.",
+C29,C,29,78,0,0,0,1,0,0,Few utility services.,
+C30,C,30,79,0,0,1,0,1,0,"Older residential district in part, with railway pollution.",
+C31,C,31,80,0,0,1,0,1,0,"Rail and commercial activities, bridges, pollution and broad obsolescence.",
+C32,C,32,81,0,0,1,0,1,0,"Industrial zoning, railway pollution and broad obsolescence.",
+C33,C,33,82,0,0,1,1,0,0,"Railroad, cinder surfacing, limited services and transport.",
+C34,C,34,83,0,0,0,1,0,0,Dead ends and isolation.,
+C35,C,35,84,0,0,0,0,0,0,Peripheral location only.,
+D1,D,1,85,0,0,1,1,0,0,"Street paving and lot size, railroad and industry nearby.",The appraiser made a class judgment about residents.
+D2,D,2,86,0,0,0,1,0,1,Inexpensive older homes.,Identifies the residents of a new public project as Black. The surrounding area receives separate criticism.
+D3,D,3,87,0,0,1,1,0,1,"Street paving and lot size, railroad and creek nearby.",Racial label for the area follows complaints about pollution.
+D4,D,4,88,0,0,0,1,0,0,Constrained lots and inadequate improvements.,
+D5,D,5,89,0,0,1,0,1,0,"Railways, pollution and broad obsolescence.",
+D6,D,6,90,0,0,1,1,0,0,"Rail line, few paved roads, small lots and access issues.",The appraiser also praised some houses in the middle of the district.
+D7,D,7,91,0,0,0,0,0,0,Cemetery and low-lying terrain.,
+D8,D,8,92,1,0,0,1,0,1,"Poor upkeep, Black residents and lower-income white residents.",The appraiser blames racial and income change for decline and also mentions vacancy.
+D9,D,9,93,0,0,1,0,1,0,General neighborhood decay and shift toward industrial and commercial use.,
