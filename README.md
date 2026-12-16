@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36458986/README.md)
 # Mapping Inequality: Race, Housing, and Neighborhood Classification in Toledo, OH, in 1938
 
 *Investigating Race, Housing, and Industry in Toledo’s 1938 HOLC Neighborhood Appraisals*
@@ -8,7 +7,7 @@ Wil White · Denison University · December 16, 2026
 ## Read the project
 
 - [Open the Jupyter notebook](Toledo_GitHub_Final/Toledo_HOLC_Final.ipynb) to read the project, review the Python code and see all five figures. The first three figures cover the historical argument. Figures A1 and A2 in the appendix show the original results and which entries changed.
-- Download [the HTML report](Toledo_GitHub_Final/Toledo_HOLC_Final.html) and open it in a browser for expandable code, section links and an index of the 78 forms. The charts and tables work offline. The linked historical sources require internet access.
+- Download [the HTML report](Toledo_GitHub_Final/Toledo_HOLC_Final-3.html) and open it in a browser for expandable code, section links and an index of the 78 forms. The charts and tables work offline. The linked historical sources require internet access.
 - The section **How the feedback changed my argument** explains how the comparisons and the interpretation changed after peer and instructor review. The notebook and HTML also include six scholarly interpretations, the bibliography, and the generative AI disclosure with four prompt examples.
 
 ## Run the notebook
